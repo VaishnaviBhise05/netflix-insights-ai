@@ -1,0 +1,9 @@
+streamlit>=1.40
+openai>=1.50
+anthropic>=0.40
+pandas>=2.0
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+sqlglot>=25.0
+plotly>=5.20
+python-dotenv>=1.0
